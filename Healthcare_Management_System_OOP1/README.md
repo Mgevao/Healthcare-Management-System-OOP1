@@ -42,6 +42,3 @@ python create_admin.py
 - Python/PostgreSQL integration: `database.py`, `repositories/`, `ui/`
 - Tests: `tests/test_database.py`, `docs/TEST_PLAN.md`
 
-## Honest implementation scope
-GUI CRUD is included for the modules listed above. Prescription items, medication catalogue, invoice line items and payments currently have database structures but no dedicated GUI workflows. Login is functional but role-based authorization is not yet enforced. See `docs/DEVELOPMENT_ROADMAP.md`.
-
