@@ -45,5 +45,3 @@ python create_admin.py
 ## Honest implementation scope
 GUI CRUD is included for the modules listed above. Prescription items, medication catalogue, invoice line items and payments currently have database structures but no dedicated GUI workflows. Login is functional but role-based authorization is not yet enforced. See `docs/DEVELOPMENT_ROADMAP.md`.
 
-## GitHub
-Commit all source, SQL, docs and tests. Do not upload `.env`, `.venv`, passwords, private credentials or real patient information. Add screenshots from your own running app and pgAdmin.
