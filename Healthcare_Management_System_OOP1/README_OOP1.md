@@ -4,6 +4,7 @@
 **Application:** Python desktop application with PyQt6  
 **Database:** PostgreSQL  
 **Project:** Healthcare Management System
+**class:** DIT 1102 group 10(sahr moses Geavo,Emanie Beckly,kadiatu bintu kamara,Tara s kamara,Patrick johnson)
 
 ## Overview
 This submission contains the HCMS desktop application, Python source, SQL integration layer, and a dedicated `models/` package demonstrating the OOP concepts required for the OOP 1 coursework. The healthcare application is an academic prototype.
@@ -37,9 +38,3 @@ Follow `README.md` for PostgreSQL setup, `.env` configuration, administrator cre
 - **Clear ownership:** identify group members and their contributions in the repository and report.
 - **Do no harm:** this is not a certified clinical system and must not be used for diagnosis, treatment or real patient care.
 
-## Before submission
-1. Add all group member names and lecturer details.
-2. Capture genuine screenshots of the running application and OOP examples.
-3. Run tests locally and replace any planned evidence with actual output.
-4. Check the final report against the lecturer's OOP 1 brief (including required page count and formatting).
-5. Upload this folder's contents to a separate OOP 1 GitHub repository.
